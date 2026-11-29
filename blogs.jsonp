@@ -42,4 +42,8 @@ blogs =
     {"topic":"2024"},
     {"name":"blog/2024/transitioning/transitioning.jpg", "link":"blog/2024/transitioning/transitioning.html", "desc":"9/1: Transitioning"},
     {"close":true},
+
+    {"topic":"2026"},
+    {"name":"blog/2026/pacific-coast/pacific-coast.jpg", "link":"blog/2026/pacific-coast/pacific-coast.html", "desc":"11/29: Pacific Coast Trip"},
+    {"close":true},
 ]
