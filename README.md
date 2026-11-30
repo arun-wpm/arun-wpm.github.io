@@ -1,2 +1,2 @@
-# rayaburong.github.io
-Just a random website.
+# arun-wpm.github.io
+Arun's personal website.
